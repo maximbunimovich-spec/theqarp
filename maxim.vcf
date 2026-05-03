@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Maxim Bunimovich
+N:Bunimovich;Maxim;;;
+ORG:The QARP Academy SL
+TITLE:Founder and CEO / Quality Auditor
+TEL;TYPE=CELL,PREF:+34625263964
+TEL;TYPE=CELL:+48453231024
+EMAIL:maxim.bunimovich@theqarp.com
+URL:https://theqarp.com
+ADR;TYPE=WORK:;;Av. Lluis Companys 1;Castelldefels;Barcelona;08860;Spain
+END:VCARD
